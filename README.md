@@ -40,7 +40,6 @@ IEEE ICCIT 2026
 ### 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/smkhadija/
-- Portfolio: https://smkadija.vercel.app
 - GitHub: https://github.com/smkadija
 
 ---
